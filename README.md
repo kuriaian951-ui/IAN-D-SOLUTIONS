@@ -133,4 +133,4 @@ The four brand colours (navy `#101C35`, gold `#D6AC55`, white, light grey `#F5F7
 ## Notes
 - No cookies, trackers or paid APIs are used.
 - The site has no testimonials or results statistics, by design. Add them only if they are real and you have permission.
-- The icon in the header and `assets/favicon.svg` is a simple open-book mark made for this site; replace it with your own logo any time by swapping the files.
+- The header and browser-tab icon use `assets/logo-mark.svg`, the symbol from your logo. The full logo is in `assets/logo.svg`.

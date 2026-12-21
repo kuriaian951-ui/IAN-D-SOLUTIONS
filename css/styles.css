@@ -110,7 +110,7 @@ p { margin: 0 0 1em; }
 .site-header.scrolled { border-color: var(--line); box-shadow: 0 6px 20px -16px rgba(16, 28, 53, .5); }
 .header-inner { display: flex; align-items: center; justify-content: space-between; height: var(--header-h); gap: 16px; }
 .brand { display: flex; align-items: center; gap: 12px; text-decoration: none; }
-.brand-mark { width: 40px; height: 40px; }
+.brand-mark { width: 48px; height: 48px; flex: none; }
 .brand-text { display: flex; flex-direction: column; line-height: 1.1; }
 .brand-name { font-family: var(--font-head); font-weight: 800; font-size: 1.02rem; color: var(--navy); letter-spacing: .01em; }
 .brand-sub { font-size: .8rem; color: var(--gold-dark); font-weight: 700; }
@@ -161,7 +161,7 @@ p { margin: 0 0 1em; }
 }
 @media (max-width: 380px) {
   .brand-name { font-size: .9rem; }
-  .brand-mark { width: 34px; height: 34px; }
+  .brand-mark { width: 40px; height: 40px; }
 }
 
 /* ---------- Hero ---------- */

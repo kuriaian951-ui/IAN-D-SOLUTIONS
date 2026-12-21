@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#EBD08F"/><stop offset="0.5" stop-color="#D6B36A"/><stop offset="1" stop-color="#B8934A"/></linearGradient></defs>
+<rect width="600" height="600" fill="#071426"/>
+<g transform="translate(40,0)">
+<rect x="240" y="150" width="34" height="120" fill="url(#g)"/>
+<path d="M274 167H318A43 43 0 0 1 318 253H274" fill="none" stroke="url(#g)" stroke-width="34"/>
+<rect x="240" y="100" width="34" height="34" fill="#397BFF"/>
+<path d="M291 218H326" stroke="#071426" stroke-width="0"/>
+</g>
+<text x="300" y="400" text-anchor="middle" font-family="Montserrat,'Century Gothic',Futura,sans-serif" font-weight="600" font-size="120" letter-spacing="28" fill="#FFFFFF" dx="14">IAN</text>
+<line x1="150" y1="440" x2="450" y2="440" stroke="#D6B36A" stroke-width="1.5"/>
+<text x="300" y="485" text-anchor="middle" font-family="Montserrat,'Century Gothic',Futura,sans-serif" font-weight="500" font-size="21" letter-spacing="11" fill="#D6B36A" dx="6">DIGITAL SOLUTIONS</text>
+</svg>
