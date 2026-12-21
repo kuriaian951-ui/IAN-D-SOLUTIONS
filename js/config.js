@@ -32,7 +32,7 @@ window.SITE_CONFIG = {
      filled in for you. */
   tutor: {
     name: "Ian Kuria Mwangi",  // e.g. "Ian Mwangi"
-    intro: "",        // 1–3 sentences about you, in your own words
+    intro: "I am a Mathematics and English tutor based in Gatundu, Kiambu County. I help CBC learners in Grades 1 to 9 understand each topic step by step and grow in confidence through practice.",  // 1–3 sentences about you, in your own words
     approach: "Each lesson begins with a short check of what the learner already knows. New ideas are explained in small steps with worked examples, followed by practice questions the learner attempts independently. Mistakes are reviewed together so the learner understands the reason behind each correction."
   },
 
