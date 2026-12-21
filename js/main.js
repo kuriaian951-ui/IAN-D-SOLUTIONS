@@ -60,6 +60,8 @@
 
   const nameVal = String(get(CFG, "tutor.name") || "").trim();
   const initialsEl = $("[data-initials]");
+  // Do not show a "Your tutor" heading with no name under it
+  if (!nameVal && !hints && $(".tutor-label")) $(".tutor-label").hidden = true;
   if (initialsEl && nameVal) {
     initialsEl.textContent = nameVal.split(/\s+/).slice(0, 2).map((w) => w[0].toUpperCase()).join("");
   }
@@ -79,7 +81,9 @@
 
   function showWaNote() {
     if (!waNote) return;
-    waNote.textContent = "WhatsApp is not connected yet. Add your WhatsApp number in js/config.js and this button will open a chat with a ready-written message.";
+    waNote.textContent = hints
+      ? "WhatsApp is not connected yet. Add your WhatsApp number in js/config.js and this button will open a chat with a ready-written message."
+      : "WhatsApp enquiries are opening soon. Please check back shortly.";
     waNote.hidden = false;
   }
   function wireWhatsApp(el, message) {
@@ -437,7 +441,13 @@
   const endpoint = String(get(CFG, "form.endpoint") || "").trim();
   const formMode = $("#formMode");
   if (formMode && !endpoint) {
-    formMode.textContent = "This form is a front-end demonstration and does not send enquiries yet. When you submit it, it prepares a WhatsApp message with your details instead.";
+    if (hints) formMode.textContent = "This form is a front-end demonstration and does not send enquiries yet. When you submit it, it prepares a WhatsApp message with your details instead.";
+    else if (WA) formMode.textContent = "When you submit, your details are prepared as a WhatsApp message for you to send.";
+    else {
+      // No way to deliver an enquiry yet: say so and do not collect details
+      formMode.textContent = "Online enquiries are opening soon. Please check back shortly.";
+      $("#formSubmit").disabled = true;
+    }
   }
   function fieldError(input, msg) {
     const wrap = input.closest(".field");
@@ -483,7 +493,7 @@
 
     if (!endpoint) {
       status.classList.add("ok");
-      status.innerHTML = "<p><b>Demo mode: nothing has been sent yet.</b> This form is a front-end demonstration with no server behind it. Your details are ready as a WhatsApp message, so you can send them now:</p>";
+      status.innerHTML = "<p><b>One more step: nothing has been sent yet.</b> Your details are ready as a WhatsApp message, so you can send them now:</p>";
       status.appendChild(waButton());
       return;
     }

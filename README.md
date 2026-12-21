@@ -9,7 +9,7 @@ ian-digital-solutions/
 ├── css/styles.css      Colours, fonts and layout
 ├── js/
 │   ├── config.js       ★ YOUR DETAILS: WhatsApp, phone, email, rates, grades
-│   ├── lessons.js      ★ YOUR LESSONS: the 10 sample lessons (add or edit here)
+│   ├── lessons.js      ★ YOUR LESSONS: the 16 sample lessons (add or edit here)
 │   └── main.js         The site's behaviour (you do not need to edit this)
 ├── assets/             Logo icon and social-share image
 └── README.md           This guide
@@ -56,7 +56,7 @@ Open **`js/config.js`** in any text editor (Notepad is fine). Change the text be
 
 ## 3. Edit or add lessons
 
-All ten sample lessons live in **`js/lessons.js`**. Each lesson is one block between `{ }`.
+All sixteen sample lessons live in **`js/lessons.js`**. Each lesson is one block between `{ }`.
 
 - **Edit a lesson:** change the text inside its block.
 - **Add a lesson:** copy a whole block, paste it before the closing `];`, give it a new unique `id`, and change the content. It appears in the Samples section automatically.

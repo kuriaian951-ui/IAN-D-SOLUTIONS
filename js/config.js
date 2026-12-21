@@ -92,5 +92,5 @@ window.SITE_CONFIG = {
      true  = show a yellow reminder bar and dashed outlines on any
              detail that is still empty (useful while you edit).
      false = hide them. Set to false before you publish.               */
-  showSetupHints: true
+  showSetupHints: false
 };

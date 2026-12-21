@@ -630,3 +630,6 @@ body.dialog-open { overflow: hidden; }
   #printArea .notes th, #printArea .guide th { background: #e6e6e6; color: #000; }
   #printArea input::placeholder, #printArea textarea::placeholder { color: transparent; }
 }
+
+/* Buttons that cannot be used yet */
+.btn:disabled { opacity: .5; cursor: not-allowed; }

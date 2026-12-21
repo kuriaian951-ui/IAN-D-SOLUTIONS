@@ -23,6 +23,69 @@ window.LESSONS = [
   /* ===================== MATHEMATICS ===================== */
 
   {
+    id: "math-g1-addition",
+    subject: "math",
+    title: "Adding Numbers up to 50",
+    grade: "Grade 1",
+    summary: "Count on to add small numbers, using objects and tens and ones.",
+    objectives: [
+      "Add two single-digit numbers.",
+      "Add a 2-digit number and a 1-digit number without regrouping.",
+      "Use addition in everyday stories."
+    ],
+    notes: `
+      <p><b>To add</b> means to put things together. The sign for add is <b>+</b>.</p>
+      <p><b>Count on:</b> start with the bigger number, then count forward.</p>
+      <p>To find 6 + 3, start at 6 and count three more: 7, 8, 9.</p>
+      <p><b>Tens and ones:</b> in 24 there are 2 tens and 4 ones. To add 3, add it to the ones.</p>
+      <div class="callout"><p><b>Parent tip:</b> read the questions aloud and let your child count with bottle tops or beans.</p></div>`,
+    examples: [
+      { q: `5 + 2`, steps: [`Start at 5.`, `Count two more: 6, 7.`], answer: `7` },
+      { q: `24 + 3`, steps: [`Add the ones: 4 + 3 = 7.`, `Keep the 2 tens.`], answer: `27` },
+      { q: `Juma has 4 mangoes. He gets 5 more. How many has he now?`, steps: [`Start at 5.`, `Count four more: 6, 7, 8, 9.`], answer: `9 mangoes` }
+    ],
+    practiceIntro: "Type the number.",
+    practice: [
+      { type: "text", q: `3 + 4 =`, answer: ["7"], show: "7", explain: `Start at 4 and count three more: 5, 6, 7.` },
+      { type: "text", q: `8 + 1 =`, answer: ["9"], show: "9", explain: `One more than 8 is 9.` },
+      { type: "text", q: `12 + 5 =`, answer: ["17"], show: "17", explain: `2 ones and 5 ones make 7 ones. Keep the 1 ten.` },
+      { type: "text", q: `31 + 6 =`, answer: ["37"], show: "37", explain: `1 one and 6 ones make 7 ones. Keep the 3 tens.` },
+      { type: "text", q: `2 + 3 + 4 =`, answer: ["9"], show: "9", explain: `2 + 3 = 5, then 5 + 4 = 9.` },
+      { type: "text", q: `Akinyi has 6 pencils. Her friend gives her 2 more. How many pencils does she have?`, answer: ["8"], show: "8", explain: `6 + 2 = 8.` }
+    ]
+  },
+
+  {
+    id: "math-g2-multiplication",
+    subject: "math",
+    title: "Multiplication as Repeated Addition",
+    grade: "Grade 2",
+    summary: "See equal groups and turn repeated addition into multiplication.",
+    objectives: [
+      "Recognise equal groups.",
+      "Add the same number again and again.",
+      "Write repeated addition as a multiplication sentence."
+    ],
+    notes: `
+      <p><b>Multiplication</b> is a quick way of adding equal groups. The sign is <b>×</b>.</p>
+      <p>3 groups of 2 is 2 + 2 + 2 = 6. We write <b>3 × 2 = 6</b>.</p>
+      <div class="callout"><p><b>Try it:</b> make equal groups with stones or bottle tops, then count them all.</p></div>`,
+    examples: [
+      { q: `4 + 4 + 4`, steps: [`There are 3 groups of 4.`, `We write 3 × 4.`, `4, 8, 12.`], answer: `3 × 4 = 12` },
+      { q: `5 × 2`, steps: [`This means 5 groups of 2.`, `2 + 2 + 2 + 2 + 2 = 10.`], answer: `10` }
+    ],
+    practiceIntro: "Choose or type your answer.",
+    practice: [
+      { type: "choice", q: `Which is the same as 2 + 2 + 2 + 2?`, options: ["4 × 2", "2 × 2", "4 + 2", "8 × 2"], correct: 0, explain: `There are 4 groups of 2.` },
+      { type: "text", q: `3 + 3 + 3 =`, answer: ["9"], show: "9", explain: `3 groups of 3 make 9.` },
+      { type: "text", q: `4 × 2 =`, answer: ["8"], show: "8", explain: `2 + 2 + 2 + 2 = 8.` },
+      { type: "text", q: `5 × 3 =`, answer: ["15"], show: "15", explain: `3, 6, 9, 12, 15.` },
+      { type: "text", q: `3 × 10 =`, answer: ["30"], show: "30", explain: `10 + 10 + 10 = 30.` },
+      { type: "text", q: `There are 4 plates. Each plate has 3 bananas. How many bananas are there?`, answer: ["12"], show: "12", explain: `4 × 3 = 12.` }
+    ]
+  },
+
+  {
     id: "math-fractions",
     subject: "math",
     title: "Adding and Subtracting Fractions",
@@ -226,7 +289,110 @@ window.LESSONS = [
     ]
   },
 
+  {
+    id: "math-g9-indices",
+    subject: "math",
+    title: "Laws of Indices",
+    grade: "Grade 9",
+    summary: "Multiply, divide and raise powers, including zero and negative indices.",
+    objectives: [
+      "Write repeated multiplication in index form.",
+      "Apply the multiplication, division and power laws of indices.",
+      "Evaluate zero and negative indices.",
+      "Solve simple equations involving indices."
+    ],
+    notes: `
+      <p>In 2<sup>5</sup>, the number 2 is the <b>base</b> and 5 is the <b>index</b> (power). It means 2 × 2 × 2 × 2 × 2 = 32.</p>
+      <div class="table-wrap"><table>
+        <tr><th>Law</th><th>Rule</th><th>Example</th></tr>
+        <tr><td>Multiplying</td><td>a<sup>m</sup> × a<sup>n</sup> = a<sup>m+n</sup></td><td>3<sup>2</sup> × 3<sup>4</sup> = 3<sup>6</sup></td></tr>
+        <tr><td>Dividing</td><td>a<sup>m</sup> ÷ a<sup>n</sup> = a<sup>m−n</sup></td><td>5<sup>7</sup> ÷ 5<sup>4</sup> = 5<sup>3</sup></td></tr>
+        <tr><td>Power of a power</td><td>(a<sup>m</sup>)<sup>n</sup> = a<sup>mn</sup></td><td>(2<sup>3</sup>)<sup>2</sup> = 2<sup>6</sup></td></tr>
+        <tr><td>Zero index</td><td>a<sup>0</sup> = 1</td><td>7<sup>0</sup> = 1</td></tr>
+        <tr><td>Negative index</td><td>a<sup>−n</sup> = ${f(1, "a<sup>n</sup>")}</td><td>2<sup>−3</sup> = ${f(1,8)}</td></tr>
+      </table></div>
+      <div class="callout"><p><b>Watch out:</b> the multiplying and dividing laws work only when the <b>bases are the same</b>. In the zero and negative index rules, a is not 0.</p></div>`,
+    examples: [
+      { q: `2<sup>3</sup> × 2<sup>4</sup>`, steps: [`Same base, so add the indices: 3 + 4 = 7.`, `2<sup>7</sup> = 128.`], answer: `128` },
+      { q: `10<sup>6</sup> ÷ 10<sup>4</sup>`, steps: [`Subtract the indices: 6 − 4 = 2.`, `10<sup>2</sup> = 100.`], answer: `100` },
+      { q: `Solve 3<sup>x</sup> = 81`, steps: [`81 = 3 × 3 × 3 × 3 = 3<sup>4</sup>.`, `The bases are equal, so the indices are equal.`], answer: `x = 4` }
+    ],
+    practiceIntro: "Type fractions with a slash, for example 1/8.",
+    practice: [
+      { type: "choice", q: `Simplify a<sup>5</sup> × a<sup>3</sup>`, options: ["a<sup>15</sup>", "a<sup>8</sup>", "a<sup>2</sup>", "2a<sup>8</sup>"], correct: 1, explain: `Add the indices: 5 + 3 = 8.` },
+      { type: "text", q: `Evaluate 5<sup>9</sup> ÷ 5<sup>7</sup>`, answer: ["25"], show: "25", explain: `5<sup>9−7</sup> = 5<sup>2</sup> = 25.` },
+      { type: "text", q: `Evaluate (2<sup>2</sup>)<sup>3</sup>`, answer: ["64"], show: "64", explain: `2<sup>2×3</sup> = 2<sup>6</sup> = 64.` },
+      { type: "text", q: `Evaluate 9<sup>0</sup> + 4<sup>2</sup>`, answer: ["17"], show: "17", explain: `9<sup>0</sup> = 1 and 4<sup>2</sup> = 16. 1 + 16 = 17.` },
+      { type: "text", q: `Evaluate 4<sup>−2</sup> as a fraction.`, answer: ["1/16"], show: f(1,16), explain: `4<sup>−2</sup> = ${f(1, "4<sup>2</sup>")} = ${f(1,16)}.` },
+      { type: "text", q: `Solve 2<sup>x</sup> = 32`, answer: ["5"], show: "x = 5", explain: `32 = 2<sup>5</sup>, so x = 5.` }
+    ]
+  },
+
   /* ===================== ENGLISH ===================== */
+
+  {
+    id: "eng-g1-plurals",
+    subject: "english",
+    title: "One and Many",
+    grade: "Grade 1",
+    summary: "Add -s or -es to show more than one.",
+    objectives: [
+      "Tell the difference between one and many.",
+      "Add -s to make most words mean more than one.",
+      "Add -es to words ending in s, x, ch or sh."
+    ],
+    notes: `
+      <p><b>One</b> thing: a cup. <b>Many</b> things: cups.</p>
+      <p>For most words, add <b>-s</b>: <i>book → books</i>.</p>
+      <p>For words ending in <b>s, x, ch, sh</b>, add <b>-es</b>: <i>box → boxes</i>.</p>
+      <div class="callout"><p><b>Parent tip:</b> point at things at home and ask, “One or many?”</p></div>`,
+    examples: [
+      { q: `One dog, two ___`, steps: [`Add s to dog.`], answer: `dogs` },
+      { q: `One brush, three ___`, steps: [`Brush ends in sh, so add es.`], answer: `brushes` }
+    ],
+    practiceIntro: "Choose or type one word.",
+    practice: [
+      { type: "text", q: `One cat, two ___`, answer: ["cats"], show: "cats", explain: `Add s.` },
+      { type: "text", q: `One pen, five ___`, answer: ["pens"], show: "pens", explain: `Add s.` },
+      { type: "choice", q: `One box, two ___`, options: ["boxs", "boxes", "box"], correct: 1, explain: `Box ends in x, so add es.` },
+      { type: "choice", q: `Which word means more than one?`, options: ["cup", "chair", "trees"], correct: 2, explain: `Trees has s, so it means many.` },
+      { type: "text", q: `One bus, two ___`, answer: ["buses"], show: "buses", explain: `Bus ends in s, so add es.` },
+      { type: "choice", q: `Which is correct?`, options: ["I have two hand.", "I have two hands.", "I have two handes."], correct: 1, explain: `Two means many, and we add s to hand.` }
+    ]
+  },
+
+  {
+    id: "eng-g2-was-were",
+    subject: "english",
+    title: "Was and Were",
+    grade: "Grade 2",
+    summary: "Talk about the past using was for one and were for many.",
+    objectives: [
+      "Use “was” and “were” to talk about the past.",
+      "Choose “was” for one person or thing.",
+      "Choose “were” for more than one, and with “you”."
+    ],
+    notes: `
+      <p>We use <b>was</b> and <b>were</b> to talk about what has already happened.</p>
+      <div class="table-wrap"><table>
+        <tr><th>was</th><th>were</th></tr>
+        <tr><td>I, he, she, it</td><td>we, you, they</td></tr>
+        <tr><td>The goat was hungry.</td><td>The goats were hungry.</td></tr>
+      </table></div>`,
+    examples: [
+      { q: `Today I <b>am</b> at home. Yesterday I ___ at school.`, steps: [`Yesterday is in the past.`, `With “I” we use “was”.`], answer: `I was at school.` },
+      { q: `The boys ___ happy.`, steps: [`“The boys” means more than one.`], answer: `The boys were happy.` }
+    ],
+    practiceIntro: "Type was or were.",
+    practice: [
+      { type: "text", q: `She ___ in the garden.`, answer: ["was"], show: "was", explain: `She is one person.` },
+      { type: "text", q: `We ___ at the market.`, answer: ["were"], show: "were", explain: `We means more than one.` },
+      { type: "text", q: `The cow ___ in the shed.`, answer: ["was"], show: "was", explain: `One cow.` },
+      { type: "text", q: `The hens ___ eating maize.`, answer: ["were"], show: "were", explain: `Hens means many.` },
+      { type: "text", q: `You ___ very helpful yesterday.`, answer: ["were"], show: "were", explain: `We always use “were” with “you”.` },
+      { type: "choice", q: `Which sentence is correct?`, options: ["They was late.", "They were late.", "He were late."], correct: 1, explain: `They takes were; he takes was.` }
+    ]
+  },
 
   {
     id: "eng-nouns-verbs",
@@ -457,5 +623,47 @@ window.LESSONS = [
       <p>The morning of my first school trip began before the sun had properly risen. I woke to the sound of Mum humming in the kitchen and the smell of warm chapati drifting down the corridor. My bag was already packed, but I checked it three times anyway.</p>
       <p>At school, the whole class climbed into a rattling green bus. We sang all the way to the museum, and Mr Otieno pretended to cover his ears. Inside, I stood face to face with the skeleton of a giant elephant. My heart thumped and I could not say a word.</p>
       <p>On the ride home, I was tired but smiling. I knew then that I would remember that day for the rest of my life.</p>`
+  },
+
+  {
+    id: "eng-g9-reported-speech",
+    subject: "english",
+    title: "Direct and Indirect Speech",
+    grade: "Grade 9",
+    summary: "Report what someone said, changing tense, pronouns and time words.",
+    objectives: [
+      "Distinguish between direct and indirect speech.",
+      "Change tenses, pronouns and time expressions when reporting.",
+      "Report statements and questions accurately."
+    ],
+    notes: `
+      <p><b>Direct speech</b> gives the exact words in quotation marks: <i>Asha said, “I am tired.”</i></p>
+      <p><b>Indirect (reported) speech</b> reports the meaning: <i>Asha said that she was tired.</i></p>
+      <p>When the reporting verb is in the past (said, asked), we usually move the tense back:</p>
+      <div class="table-wrap"><table>
+        <tr><th>Direct</th><th>Indirect</th></tr>
+        <tr><td>am / is</td><td>was</td></tr>
+        <tr><td>write</td><td>wrote</td></tr>
+        <tr><td>wrote / have written</td><td>had written</td></tr>
+        <tr><td>will</td><td>would</td></tr>
+        <tr><td>can</td><td>could</td></tr>
+        <tr><td>today</td><td>that day</td></tr>
+        <tr><td>tomorrow</td><td>the next day</td></tr>
+        <tr><td>yesterday</td><td>the day before</td></tr>
+      </table></div>
+      <div class="callout"><p><b>Questions:</b> use statement word order and no question mark. <i>“Where do you live?”</i> becomes <i>He asked where I lived.</i></p></div>`,
+    examples: [
+      { q: `Juma said, “I will call you tomorrow.” (spoken to me)`, steps: [`“will” becomes “would”.`, `“I” becomes “he” and “you” becomes “me”.`, `“tomorrow” becomes “the next day”.`], answer: `Juma said that he would call me the next day.` },
+      { q: `The teacher asked, “Have you finished?” (spoken to the class)`, steps: [`A yes/no question uses “if” or “whether”.`, `“have finished” becomes “had finished”.`], answer: `The teacher asked the class if they had finished.` }
+    ],
+    practiceIntro: "Choose the correct answer or complete the sentence.",
+    practice: [
+      { type: "choice", q: `Mary said, “I am reading.”`, options: ["Mary said that I am reading.", "Mary said that she was reading.", "Mary said that she is read.", "Mary said that she had read."], correct: 1, explain: `“I” becomes “she” and “am reading” becomes “was reading”.` },
+      { type: "text", q: `Complete: Peter said, “I can swim.” → Peter said that he ___ swim.`, answer: ["could"], show: "could", explain: `“can” becomes “could”.` },
+      { type: "text", q: `Complete: She said, “We will travel.” → She said that they ___ travel.`, answer: ["would"], show: "would", explain: `“will” becomes “would”.` },
+      { type: "text", q: `Complete: Ali said, “I lost my pen.” → Ali said that he ___ his pen.`, answer: ["had lost"], show: "had lost", explain: `The simple past moves back to the past perfect.` },
+      { type: "choice", q: `“Where is the library?” the visitor asked.`, options: ["The visitor asked where is the library.", "The visitor asked where the library was.", "The visitor asked where was the library?"], correct: 1, explain: `Reported questions use statement word order and no question mark.` },
+      { type: "choice", q: `In indirect speech, “yesterday” usually becomes ___.`, options: ["the next day", "that day", "the day before", "today"], correct: 2, explain: `Time words change to match the time of reporting.` }
+    ]
   }
 ];
