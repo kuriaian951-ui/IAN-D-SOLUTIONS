@@ -13,7 +13,7 @@ window.SITE_CONFIG = {
      Leave empty ("") until you are ready. The site then shows a reminder
      instead of a broken link. */
   whatsapp: {
-    number: "",
+    number: "254741102942",
     countryCode: "254",
     message: "Hello Ian Digital Solutions. I am interested in CBC Mathematics and English tutoring for my child. Kindly share more information."
   },
@@ -22,16 +22,16 @@ window.SITE_CONFIG = {
      Shown in the About card, the Contact section and the footer.
      Leave a value empty ("") and a clearly marked placeholder is shown. */
   contact: {
-    phone: "",        // e.g. "+254 712 345 678"
-    email: "",        // e.g. "info@example.com"
-    location: ""      // e.g. "Nairobi, Kenya (online lessons nationwide)"
+    phone: "0741 102 942",        // e.g. "+254 712 345 678"
+    email: "ianm38087@gmail.com",        // e.g. "info@example.com"
+    location: "Gatundu, Kiambu County"      // e.g. "Nairobi, Kenya (online lessons nationwide)"
   },
 
   /* ---------- 3. About the tutor ----------
      Only write what is true. No qualifications or experience are
      filled in for you. */
   tutor: {
-    name: "",         // e.g. "Ian Mwangi"
+    name: "Ian Kuria Mwangi",  // e.g. "Ian Mwangi"
     intro: "",        // 1–3 sentences about you, in your own words
     approach: "Each lesson begins with a short check of what the learner already knows. New ideas are explained in small steps with worked examples, followed by practice questions the learner attempts independently. Mistakes are reviewed together so the learner understands the reason behind each correction."
   },
@@ -51,29 +51,29 @@ window.SITE_CONFIG = {
       icon: "laptop",
       title: "Online tutoring",
       description: "Live lessons from home using a video-call app, with shared practice questions.",
-      rate: "",
-      unit: "per session"
+      rate: "400",
+      unit: "per hour"
     },
     {
       icon: "home",
       title: "Physical tutoring",
       description: "Face-to-face lessons, subject to your location and tutor availability.",
-      rate: "",
-      unit: "per session"
+      rate: "400",
+      unit: "per hour"
     },
     {
       icon: "person",
       title: "Individual learning support",
       description: "One-to-one attention that follows your child's pace and school work.",
-      rate: "",
-      unit: "per session"
+      rate: "400",
+      unit: "per hour"
     },
     {
       icon: "refresh",
       title: "Revision sessions",
       description: "Focused revision before opening-day tests, mid-term and end-of-term exams.",
-      rate: "",
-      unit: "per session"
+      rate: "400",
+      unit: "per hour"
     }
   ],
   ratesNote: "Rates are confirmed with you before lessons begin. Ask about arrangements for more than one learner.",
