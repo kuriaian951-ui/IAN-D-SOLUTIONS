@@ -134,3 +134,15 @@ The four brand colours (navy `#101C35`, gold `#D6AC55`, white, light grey `#F5F7
 - No cookies, trackers or paid APIs are used.
 - The site has no testimonials or results statistics, by design. Add them only if they are real and you have permission.
 - The header and browser-tab icon use `assets/logo-mark.svg`, the symbol from your logo. The full logo is in `assets/logo.svg`.
+
+## Phone app (works online and offline)
+
+The website is also an installable app (a "progressive web app"). Visitors do not need an app store.
+
+- **Android (Chrome):** an "Install" bar appears after a few seconds. Or open the browser menu and choose **Install app**.
+- **iPhone (Safari):** tap **Share**, then **Add to Home Screen**.
+- After the first visit online, the home page, lessons and practice questions open with no internet. WhatsApp links and enquiries still need internet.
+
+Files that make this work: `manifest.webmanifest` (name, colours, icons), `sw.js` (saves the site for offline use), `js/pwa.js` (install bar and offline notice), `assets/icons/` (app icons).
+
+When you change the site, visitors get the new version the next time they open it online. If you **add a new file** the site needs offline, add it to `SHELL` in `sw.js` and change `VERSION` (for example `v1` to `v2`).

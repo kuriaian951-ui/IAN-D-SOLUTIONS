@@ -1,0 +1,19 @@
+{
+  "id": "./",
+  "name": "Ian Digital Solutions | CBC Tutoring",
+  "short_name": "IAN Tutor",
+  "description": "CBC Mathematics and English tutoring for Grade 1 to 9, with free sample lessons that work offline.",
+  "lang": "en-KE",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#101C35",
+  "theme_color": "#101C35",
+  "categories": ["education"],
+  "icons": [
+    { "src": "assets/icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "assets/icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "assets/icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

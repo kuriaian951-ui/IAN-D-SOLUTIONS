@@ -15,6 +15,14 @@
   <meta property="og:image" content="https://kuriaian951-ui.github.io/IAN-D-SOLUTIONS/assets/og-image.png">
 
   <link rel="icon" href="assets/logo-mark.svg" type="image/svg+xml">
+
+  <!-- Installable app (works offline) -->
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="IAN Tutor">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Kalam:wght@400;700&display=swap" rel="stylesheet">
@@ -433,9 +441,23 @@
     </defs>
   </svg>
 
+  <!-- App install prompt and offline notice (see js/pwa.js) -->
+  <div class="install-bar" id="installBar" role="region" aria-label="Install app" hidden>
+    <img src="assets/icons/icon-192.png" width="44" height="44" alt="">
+    <p id="installText">Install this app on your phone. It opens fast and works offline.</p>
+    <button type="button" class="btn btn-gold btn-sm" id="installBtn">Install</button>
+    <button type="button" class="install-close" id="installClose" aria-label="Dismiss">
+      <svg class="icon" aria-hidden="true"><use href="#i-close"/></svg>
+    </button>
+  </div>
+  <div class="offline-note" id="offlineNote" role="status" hidden>
+    You are offline. Lessons and practice still work. WhatsApp and enquiries need internet.
+  </div>
+
   <!-- Edit these two files to update the site. No build step needed. -->
   <script src="js/config.js"></script>
   <script src="js/lessons.js"></script>
   <script src="js/main.js"></script>
+  <script src="js/pwa.js"></script>
 </body>
 </html>
