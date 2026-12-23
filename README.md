@@ -146,3 +146,9 @@ The website is also an installable app (a "progressive web app"). Visitors do no
 Files that make this work: `manifest.webmanifest` (name, colours, icons), `sw.js` (saves the site for offline use), `js/pwa.js` (install bar and offline notice), `assets/icons/` (app icons).
 
 When you change the site, visitors get the new version the next time they open it online. If you **add a new file** the site needs offline, add it to `SHELL` in `sw.js` and change `VERSION` (for example `v1` to `v2`).
+
+## Google search (SEO)
+
+- The site's official address (canonical) is `https://ian-digital-solutions.pages.dev/`. If you later buy your own domain, replace that address in `index.html` (canonical, `og:url`, `og:image`, the structured data), `robots.txt` and `sitemap.xml`.
+- `index.html` holds the title, description and the structured data (JSON-LD) that tell Google you are a tutor in Gatundu. If you change your phone, email, rate or location in `js/config.js`, update the same details in the JSON-LD and in the FAQ section (they are plain text so Google can read them).
+- `robots.txt` and `sitemap.xml` are in the site root. After a major update, change the `lastmod` date in `sitemap.xml`.

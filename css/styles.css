@@ -659,3 +659,16 @@ body.dialog-open { overflow: hidden; }
   background: var(--gold); color: var(--navy);
 }
 @media print { .install-bar, .offline-note { display: none !important; } }
+
+/* ---------- FAQ ---------- */
+.faq-list { max-width: 820px; margin: 0 auto; display: grid; gap: 10px; }
+.faq-list details { background: var(--white); border: 1px solid var(--line); border-radius: var(--r-md); }
+.faq-list summary {
+  cursor: pointer; list-style: none; padding: 16px 18px; font-weight: 700; color: var(--navy);
+  display: flex; justify-content: space-between; align-items: center; gap: 12px;
+}
+.faq-list summary::-webkit-details-marker { display: none; }
+.faq-list summary::after { content: "+"; font-size: 1.5rem; line-height: 1; color: var(--gold-dark); flex: none; }
+.faq-list details[open] summary::after { content: "\2212"; }
+.faq-list summary:focus-visible { outline: 3px solid var(--gold); outline-offset: 2px; border-radius: var(--r-md); }
+.faq-list details p { margin: 0; padding: 0 18px 16px; color: var(--muted); }
