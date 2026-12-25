@@ -672,3 +672,12 @@ body.dialog-open { overflow: hidden; }
 .faq-list details[open] summary::after { content: "\2212"; }
 .faq-list summary:focus-visible { outline: 3px solid var(--gold); outline-offset: 2px; border-radius: var(--r-md); }
 .faq-list details p { margin: 0; padding: 0 18px 16px; color: var(--muted); }
+
+/* ---------- Booking, payment and cancellation ---------- */
+.policy-grid { display: grid; gap: 16px; margin-top: 28px; grid-template-columns: repeat(3, 1fr); }
+.policy-card { background: var(--white); border: 1px solid var(--line); border-radius: var(--r-md); padding: 20px; }
+.policy-card h3 { margin: 0 0 10px; color: var(--navy); font-size: 1.1rem; }
+.policy-card p { margin: 0 0 8px; color: var(--muted); }
+.policy-card p:last-child { margin-bottom: 0; }
+.policy-card ol { margin: 0; padding-left: 20px; color: var(--muted); display: grid; gap: 6px; }
+@media (max-width: 860px) { .policy-grid { grid-template-columns: 1fr; } }

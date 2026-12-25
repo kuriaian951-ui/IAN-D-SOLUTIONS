@@ -32,7 +32,7 @@ window.SITE_CONFIG = {
      filled in for you. */
   tutor: {
     name: "Ian Kuria Mwangi",  // e.g. "Ian Mwangi"
-    intro: "I am a Mathematics and English tutor based in Gatundu, Kiambu County. I help CBC learners in Grades 1 to 9 understand each topic step by step and grow in confidence through practice.",  // 1–3 sentences about you, in your own words
+    intro: "I am a Mathematics and English tutor based in Gatundu, Kiambu County, and a student of BSc Statistics and Programming at Mama Ngina University College. I teach CBC learners step by step, with worked examples and practice questions.",  // 1–3 sentences about you, in your own words
     approach: "Each lesson begins with a short check of what the learner already knows. New ideas are explained in small steps with worked examples, followed by practice questions the learner attempts independently. Mistakes are reviewed together so the learner understands the reason behind each correction."
   },
 
@@ -50,33 +50,33 @@ window.SITE_CONFIG = {
     {
       icon: "laptop",
       title: "Online tutoring",
-      description: "Live lessons from home using a video-call app, with shared practice questions.",
-      rate: "400",
+      description: "Live lessons on Google Meet or Zoom, with shared practice questions.",
+      rate: "800",
       unit: "per hour"
     },
     {
       icon: "home",
       title: "Physical tutoring",
       description: "Face-to-face lessons, subject to your location and tutor availability.",
-      rate: "400",
+      rate: "800",
       unit: "per hour"
     },
     {
       icon: "person",
       title: "Individual learning support",
       description: "One-to-one attention that follows your child's pace and school work.",
-      rate: "400",
+      rate: "800",
       unit: "per hour"
     },
     {
       icon: "refresh",
       title: "Revision sessions",
       description: "Focused revision before opening-day tests, mid-term and end-of-term exams.",
-      rate: "400",
+      rate: "800",
       unit: "per hour"
     }
   ],
-  ratesNote: "Rates are confirmed with you before lessons begin. Ask about arrangements for more than one learner.",
+  ratesNote: "KES 800 per hour is the base rate. Online and face-to-face lessons can have different charges, so the exact rate is confirmed with you on WhatsApp before the first lesson.",
 
   /* ---------- 6. Enquiry form ----------
      By default the form is a front-end demonstration: it sends nothing,

@@ -150,5 +150,5 @@ When you change the site, visitors get the new version the next time they open i
 ## Google search (SEO)
 
 - The site's official address (canonical) is `https://ian-digital-solutions.pages.dev/`. If you later buy your own domain, replace that address in `index.html` (canonical, `og:url`, `og:image`, the structured data), `robots.txt` and `sitemap.xml`.
-- `index.html` holds the title, description and the structured data (JSON-LD) that tell Google you are a tutor in Gatundu. If you change your phone, email, rate or location in `js/config.js`, update the same details in the JSON-LD and in the FAQ section (they are plain text so Google can read them).
+- `index.html` holds the title, description and the structured data (JSON-LD) that tell Google you are a tutor in Gatundu. If you change your phone, email, rate or location in `js/config.js`, update the same details in the JSON-LD, the FAQ section and the booking/payment/cancellation cards in the Lesson Arrangements section (they are plain text so Google can read them).
 - `robots.txt` and `sitemap.xml` are in the site root. After a major update, change the `lastmod` date in `sitemap.xml`.
