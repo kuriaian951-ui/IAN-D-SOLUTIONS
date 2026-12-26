@@ -39,7 +39,7 @@ window.SITE_CONFIG = {
   /* ---------- 4. Grade range ----------
      Change "from" and "to" and every grade label and the enquiry-form
      drop-down update automatically. */
-  grades: { from: 1, to: 9 },
+  grades: { from: 1, to: 6 },
 
   /* ---------- 5. Lesson arrangements and rates ----------
      rate: the amount only, e.g. "1,000". Leave "" to show "Rates on request".
@@ -58,25 +58,26 @@ window.SITE_CONFIG = {
       icon: "home",
       title: "Physical tutoring",
       description: "Face-to-face lessons, subject to your location and tutor availability.",
-      rate: "800",
-      unit: "per hour"
+      rate: "",
+      rateLabel: "Rate varies",
+      unit: "Depends on location. Confirmed on WhatsApp."
     },
     {
       icon: "person",
       title: "Individual learning support",
       description: "One-to-one attention that follows your child's pace and school work.",
       rate: "800",
-      unit: "per hour"
+      unit: "per hour online. Face-to-face rate varies."
     },
     {
       icon: "refresh",
       title: "Revision sessions",
       description: "Focused revision before opening-day tests, mid-term and end-of-term exams.",
       rate: "800",
-      unit: "per hour"
+      unit: "per hour online. Face-to-face rate varies."
     }
   ],
-  ratesNote: "KES 800 per hour is the base rate. Online and face-to-face lessons can have different charges, so the exact rate is confirmed with you on WhatsApp before the first lesson.",
+  ratesNote: "Online lessons are KES 800 per hour. Face-to-face rates vary, so the exact rate is confirmed with you on WhatsApp before the first lesson.",
 
   /* ---------- 6. Enquiry form ----------
      By default the form is a front-end demonstration: it sends nothing,

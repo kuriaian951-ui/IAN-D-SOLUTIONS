@@ -7,7 +7,7 @@
   "use strict";
 
   const CFG = window.SITE_CONFIG || {};
-  const LESSONS = Array.isArray(window.LESSONS) ? window.LESSONS : [];
+  const ALL_LESSONS = Array.isArray(window.LESSONS) ? window.LESSONS : [];
   const $ = (sel, root = document) => root.querySelector(sel);
   const $$ = (sel, root = document) => Array.from(root.querySelectorAll(sel));
   const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
@@ -17,6 +17,12 @@
   /* ---------- Grade range ---------- */
   const gFrom = Number(get(CFG, "grades.from")) || 1;
   const gTo = Number(get(CFG, "grades.to")) || 9;
+  // Show only sample lessons whose highest grade is within the grades taught
+  // (lessons for other grades stay in js/lessons.js and return if the range is widened).
+  const LESSONS = ALL_LESSONS.filter((l) => {
+    const nums = String(l.grade || "").match(/\d+/g);
+    return !nums || Number(nums[nums.length - 1]) <= gTo;
+  });
   const gradeLabel = gFrom === gTo ? `Grade ${gFrom}` : `Grade ${gFrom}–${gTo}`;
   $$("[data-grade-range]").forEach((el) => (el.textContent = gradeLabel));
   const gradeSelect = $("#f-grade");
@@ -119,7 +125,7 @@
       const hasRate = String(a.rate || "").trim() !== "";
       const rate = hasRate
         ? `<span class="rate-price">${esc(currency)} ${esc(a.rate)}</span><span class="rate-unit">${esc(a.unit || "")}</span>`
-        : `<span class="rate-price on-request">Rates on request</span><span class="rate-unit">Message us for the current rate</span>`;
+        : `<span class="rate-price on-request">${esc(a.rateLabel || "Rates on request")}</span><span class="rate-unit">${esc(a.unit || "Message us for the current rate")}</span>`;
       return `<article class="arrangement">
         <svg class="icon" aria-hidden="true"><use href="#i-${esc(a.icon || "check")}"/></svg>
         <h3>${esc(a.title)}</h3><p>${esc(a.description)}</p>

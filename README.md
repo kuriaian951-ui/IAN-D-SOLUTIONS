@@ -9,7 +9,7 @@ ian-digital-solutions/
 ├── css/styles.css      Colours, fonts and layout
 ├── js/
 │   ├── config.js       ★ YOUR DETAILS: WhatsApp, phone, email, rates, grades
-│   ├── lessons.js      ★ YOUR LESSONS: the 16 sample lessons (add or edit here)
+│   ├── lessons.js      ★ YOUR LESSONS: the 16 sample lessons (10 are shown for Grades 1 to 6) (add or edit here)
 │   └── main.js         The site's behaviour (you do not need to edit this)
 ├── assets/             Logo icon and social-share image
 └── README.md           This guide
@@ -43,7 +43,7 @@ Open **`js/config.js`** in any text editor (Notepad is fine). Change the text be
 | `contact.phone`, `contact.email`, `contact.location` | Shown in the About card, Contact section and footer. |
 | `tutor.name`, `tutor.intro` | Your name and a short introduction **in your own words**. Only write what is true: the site does not invent qualifications, experience or testimonials. |
 | `tutor.approach` | How you teach. A neutral starter text is provided; edit it to match your style. |
-| `grades.from` / `grades.to` | Default is 1 to 9. Changing these updates every grade label and the form drop-down. |
+| `grades.from` / `grades.to` | Default is 1 to 6. Sample lessons for higher grades are hidden automatically. Changing these updates every grade label and the form drop-down. |
 | `arrangements[].rate` | Your price for each lesson type, e.g. `"1,000"`. Leave `""` to show "Rates on request". |
 | `form.endpoint` | Optional, see section 5. |
 | `showSetupHints` | `true` shows a yellow reminder bar and dashed outlines on anything still empty. **Set to `false` before publishing**; empty details are then hidden from visitors. |
@@ -107,7 +107,7 @@ You need a free GitHub account for either option. Steps below use the website (n
 There is nothing to rebuild. Edited text files are the website.
 
 ### Small SEO touches after you publish
-- In `index.html`, change `assets/og-image.png` in the `og:image` line to the full address, e.g. `https://YOUR-SITE/assets/og-image.png`, so previews appear when the link is shared on WhatsApp or Facebook.
+- In `index.html`, change `assets/share-image.png` in the `og:image` line to the full address, e.g. `https://YOUR-SITE/assets/share-image.png`, so previews appear when the link is shared on WhatsApp or Facebook.
 - Add your town (e.g. "Nairobi") to the `<title>` and `description` lines near the top of `index.html` so local parents can find you.
 
 ---
